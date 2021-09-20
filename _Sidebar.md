@@ -1,7 +1,9 @@
 # Outils d'organisation
 
 * [Trello](https://trello.com/b/6JhS7omY/potagenial)
-* [Clockify]()
+* [Clockify](Objectif du client)
+* [[Rôles]]
+* [[Pratiques GitHub & Trello]]
 
 # Cahier des Charges
 
