@@ -3,7 +3,17 @@
 * [Trello](https://trello.com/b/6JhS7omY/potagenial)
 * [Clockify]()
 
-<hrule>
+# Cahier des Charges
+
+* [[Présentation du client]]
+* [[Présentation du projet]]
+* [[Objectif du client]]
+* [[Intervenants]]
+* [[Cibles & Utilisateurs]]
+* [[Demandes fonctionnelles]]
+* [[Contraintes]]
+* [[Charte graphique et ergonomique]]
+* [[Enveloppe budgétaire]]
 
 # Frontend
 
