@@ -30,14 +30,14 @@
 * [[Documentation des services d'hébergement]]
 * [[Sécurisation des services d'hébergement]]
 
-## Service VoIP
+### Service VoIP
 
 * [[Analyse du service VoIP]]
 * [[Etat des configurations du service VoIP]]
 * [[Documentation du service VoIP]]
 * [[Sécurisation du service VoIP]]
 
-## Service contact
+### Service contact
 
 * [[Analyse du service contact]]
 * [[Etat des configurations du service contact]]
