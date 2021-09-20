@@ -1,6 +1,8 @@
 <h4>
-    <code>US - 101</code> En tant que utilisateur, j'aimerai avoir une page de login pour me connecter à mon compte.
+    <code>US - 101</code>
 </h4>
+
+En tant que utilisateur, j'aimerai avoir une page de login pour me connecter à mon compte.
 
 <details>
     tmp
