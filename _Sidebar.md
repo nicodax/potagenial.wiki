@@ -48,12 +48,6 @@
 * [[Documentation du service VoIP]]
 * [[Sécurisation du service VoIP]]
 
-# Service contact
-
-* [[Analyse du service contact]]
-* [[Documentation du service contact]]
-* [[Sécurisation du service contact]]
-
 # Tests
 
 * [[Tests unitaires]]
