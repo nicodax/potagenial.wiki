@@ -72,3 +72,7 @@ SIPfoundry est un PBX open-source a priori gratuit, mais l'équipe de développe
 ## Choix, description précise et justification
 
 # Elements à configurer
+
+# Sources
+
+1. Daxhelet N. GitHub [En ligne] ; 17 août 2021 [consulté le 22 septembre 2021]. Disponible : [github.com](https://github.com/nicodax/ADMIN_2TL1-7/wiki/Analyse-du-service-VoIP)
