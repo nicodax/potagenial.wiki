@@ -87,7 +87,6 @@ Les données sont rigides, bien structurées et bien définies, ce qui garantit 
 **noSQL**
 
 Ces bases de données ne contiennent pas de tables ou de format rigide, elles sont donc beaucoup plus évolutives, mais il est facile de s’y perdre en cas de larges bases de données.
-### Choix, description précise et justification
 
 **Bases de données hybrides**
 
