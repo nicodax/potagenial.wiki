@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Il est nécessaire que les utilisateurs de l’application soient capables d’interagir avec un serveur pour se connecter au hardware du potentiel (caméra, sonde, thermomètre, etc) mais aussi pour pouvoir contacter le support technique ou simplement pour enregistrer et se connecter à leur compte utilisateur.
+Il est nécessaire que les utilisateurs de l’application soient capables d’interagir avec un serveur pour se connecter au hardware du potagenial (caméra, sonde, thermomètre, etc) mais aussi pour pouvoir contacter le support technique ou simplement pour enregistrer et se connecter à leur compte utilisateur.
 
 Suite à cette constatation, deux éléments deviennent essentiels :
 * Une API RESTfull pour réceptionner les requêtes HTTP, les traiter, et enfin y répondre. L’avantage de développer un backend fonctionnant sur HTTP est qu’il est alors possible de développer une application web utilisant le même backend.
