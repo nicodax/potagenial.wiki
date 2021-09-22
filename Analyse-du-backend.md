@@ -93,6 +93,16 @@ Ces bases de données ne contiennent pas de tables ou de format rigide, elles so
 
 Le support et la popularité de ce type de base de données est en croissance. Elles sont flexibles assez pour mélanger des données relationnelles avec des données non relationnelles.
 
+### Choix, description précise et justification
+
+Nous avons décidé de sélectionner une base de données SQL classique (serveur MySQL).
+
+Nous avons expérimenté avec MongoDB lors des projets précédents et nous avons envie d'expérimenter maintenant avec des bases de données plus conventionnelles.
+
+Cela nous permettra d'apprendre simplement l'administration structurée et rigide d'une base de donnée largement utilisée aujourd'hui. En effet, peu de données seront enregistrées au sein du serveur MySQL, aussi la tâche ne devrait pas être trop complexe.
+
+Nous sommes conscient que pour un petit nombre de données peu structurées il serait probablement plus adapté de choisir une technologie non-séquentielle, car plus facile à prendre en main. Toutefois, comme énoncé ci-dessus, il nous parait intéressant de privilégier l'apprentissage à l'efficacité dans ce cas.
+
 # Elements à configurer
 
 # Sources
