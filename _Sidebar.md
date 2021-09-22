@@ -16,6 +16,7 @@
 * [[Demandes fonctionnelles]]
 * [[Contraintes]]
 * [[Charte graphique et ergonomique]]
+* [[Maquettes]]
 * [[Enveloppe budgétaire]]
 
 # Frontend
