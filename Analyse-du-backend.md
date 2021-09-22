@@ -61,6 +61,12 @@ Tous deux sont facile à prendre en main et il est simple de trouver de l’aide
 
 ### Choix, description précise et justification
 
+Les deux possibilités semblent plus ou moins équivalentes.
+
+Nous avons décidé d'opter pour la solution Node.js. En effet, celle-ci nous est déjà familière.
+
+De plus, Node.js a un léger avantage par rapport à Python : il prend en charge, de façon native, les requêtes asynchrones. Ceci permettra au serveur backend de ne pas perdre de temps à attendre entre deux requêtes, nous gagneront ainsi en rapidité.
+
 ## Base de données
 
 ### Solutions possibles
