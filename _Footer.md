@@ -1,4 +1,4 @@
-* AWOUNTSKA Aurelle
+* AWOUNTSA Aurelle
 * BASNET Devashish
 * DAXHELET Nicolas
 * DELANNOIT Grégoire
