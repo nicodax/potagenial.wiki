@@ -88,3 +88,14 @@ Ces bases de données ne contiennent pas de tables ou de format rigide, elles so
 Le support et la popularité de ce type de base de données est en croissance. Elles sont flexibles assez pour mélanger des données relationnelles avec des données non relationnelles.
 
 # Elements à configurer
+
+# Sources
+
+1. Rapid API [En ligne] ; s.d. [consulté le 21 septembre 2021]. Disponible : [rapidapi.com](https://rapidapi.com/collection/backend-api)
+2. buildfire [En ligne] ; s.d. [consulté le 21 septembre 2021]. Disponible : [buildfire.com](https://buildfire.com/create-restful-api-mobile-app/)
+3. Tea M. Savvy [En ligne] ; 23 juillet 2019 [consulté le 21 septembre 2021]. Disponible : [savvyapps.com](https://savvyapps.com/blog/how-to-build-restful-api-mobile-app)
+4. Protorix. Medium [En ligne] ; 16 juillet 2019 [consulté le 21 septembre 2021]. Disponible : [medium.com](https://medium.com/@protorix/best-languages-to-develop-restful-apis-2eb8117933fe)
+5. nodejs [En ligne] ; s.d. [consulté le 21 septembre 2021]. Disponible : [nodejs.dev](https://nodejs.dev/learn)
+6. Section [En ligne] ; 20 août 2020 [consulté le 21 septembre 2021]. Disponible : [section.io](https://www.section.io/engineering-education/node-vs-python/)
+7. Retz J. Rapid API [En ligne] ; 23 avril 2021 [consulté le 21 septembre 2021]. Disponible : [rapidapi.com](https://rapidapi.com/blog/how-to-create-a-mobile-app-with-nodejs/)
+8. Solanki P. Mind Inventory [En ligne] ; 6 mars 2021 [consulté le 21 septembre 2021]. Disponible : [mindinventory.com](https://www.mindinventory.com/blog/python-vs-node-js/)
