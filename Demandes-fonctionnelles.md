@@ -10,4 +10,9 @@ L'application permet d'acheter un bac ou un pot ainsi que de choisir quelle(s) g
 
 L'application permet de voir en live son espace vert au travers d'une webcam.
 
-### kkkk
+### Faire appel au technicien potager:
+
+L'application permet de faire une demande au prêt du technicien pour diverses problèmes avec le potager (mauvaises herbes, limaces,...).
+
+### 
+
