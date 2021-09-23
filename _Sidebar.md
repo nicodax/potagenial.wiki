@@ -1,6 +1,6 @@
 # 0. Liens
 
-* Application
+* [[Application]]
 * Gestionnaire de sources
 * Gestionnaire de tâches
 * Gestionnaire de temps
