@@ -4,3 +4,6 @@ Dans cet esprit là, nous vendons un espace vert (des bacs ou pots) en ligne ain
 
 Cette-dernière permettra également de voir votre plantation via une webcam ainsi que de vérifier le taux d'humidité du sol grâce à une sonde. Une alerte se déclenchera en cas de taux faible et il vous sera possible d'enclencher l'arroseur automatique du potager à distance.
 
+Pour finir, vous pourrez venir récuperer le rendu du potager ou vous le faire livrer.
+
+Donc il n'y a plus d'excuse! Même vous vous pouvez avoir le clique vert!
