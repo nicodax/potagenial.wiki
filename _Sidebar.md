@@ -4,6 +4,18 @@
 # 3. Backlog
 # 4. Intégration
 # 5. Sprints
+# 6. Technologie
+# 7. Architecture / Schémas
+# 8. Testing
+# 9. Sécurité
+# 10. Devops
+# 11. GDPR
+# 12. RSE
+# 13. A mettre en avant
+# 14. Manuel d'installation
+# 15. Ressources
+# 16. Résumés personnels
+
 
 # Outils d'organisation
 
