@@ -12,7 +12,7 @@
 * [[Présentation du projet]]
 * [[Objectif du client]]
 * [[Intervenants]]
-* [[Cibles & Utilisateurs]]
+* [[Cibles et utilisateurs]]
 * [[Demandes fonctionnelles]]
 * [[Contraintes]]
 * [[Charte graphique et ergonomique]]
