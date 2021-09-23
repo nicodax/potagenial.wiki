@@ -90,5 +90,6 @@ Pour réaliser la construction de l'application, il s'appuie sur la bibliothèqu
 
 
 ## Choix, description précise et justification
+Pour la réalisation de ce projet, nous avons décidé d'utiliser le langage de programmation Java ceci pour plusieurs raisons : 
 
 # Elements à configurer
