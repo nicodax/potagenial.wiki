@@ -31,10 +31,10 @@
 
 # 5. Sprints
 
-* Sprint Planning Meeting
-* Daily Scrum Meeting
-* Sprint Review
-* Sprint Retrospective
+* [[Sprint Planning Meeting]]
+* [[Daily Scrum Meeting]]
+* [[Sprint Review]]
+* [[Sprint Retrospective]]
 
 # 6. Technologie
 
