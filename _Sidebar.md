@@ -21,7 +21,7 @@
 
 # 3. Backlog
 
-* Description des différents types d'utilisateurs
+* Description des types d'utilisateurs
 * User stories
 * Description User stories
 
