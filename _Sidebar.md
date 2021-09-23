@@ -1,4 +1,11 @@
 # 0. Liens
+
+* Application
+* Gestionnaire de sources
+* Gestionnaire de tâches
+* Gestionnaire de temps
+* Vidéo de présentation
+
 # 1. Projet
 # 2. Client
 # 3. Backlog
