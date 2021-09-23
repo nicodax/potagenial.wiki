@@ -1,16 +1,16 @@
 # 0. Liens
 
 * [[Application]]
-* Gestionnaire de sources
-* Gestionnaire de tâches
-* Gestionnaire de temps
-* Vidéo de présentation
+* [[Gestionnaire de sources]]
+* [[Gestionnaire de tâches]]
+* [[Gestionnaire de temps]]
+* [[Vidéo de présentation]]
 
 # 1. Projet
 
-* Objectif du projet
-* Maquettes et schémas
-* Contraintes techniques
+* [[Objectif du projet]]
+* [[Maquettes et schémas]]
+* [[Contraintes techniques]]
 
 # 2. Client
 
