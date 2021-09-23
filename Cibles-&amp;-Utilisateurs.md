@@ -1,1 +1,3 @@
-tmp
+Notre projet vise les personnes de tout age qui désire profiter de produits venant de leur potager mais qui sont dans l'incapacité de faire un potager.
+
+Que ce soit parcqu'ils n'ont pas le temps et les connaissances, ou parcqu'ils n'ont pas l'espace nécéssaire chez eux. Les personnes intéressées sont donc principalement des travailleurs ou des citadins vivant en appartements (ou tout autre habitation sans espace vert).
