@@ -13,20 +13,46 @@
 * Contraintes techniques
 
 # 2. Client
+
+* Description du client
+* Description des utilisateurs cibles
+* Réunions avec le client
+* Notes des réunions 
+
 # 3. Backlog
+
+* Description des différents types d'utilisateurs
+* User stories
+* Description User stories
+
 # 4. Intégration
+
+* Les aspects "intégration"
+
 # 5. Sprints
+
 # 6. Technologie
+
 # 7. Architecture / Schémas
+
 # 8. Testing
+
 # 9. Sécurité
+
 # 10. Devops
+
 # 11. GDPR
+
 # 12. RSE
+
 # 13. A mettre en avant
+
 # 14. Manuel d'installation
+
 # 15. Ressources
+
 # 16. Résumés personnels
+
 
 
 # Outils d'organisation
