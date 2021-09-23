@@ -1,3 +1,10 @@
+# 0. Liens
+# 1. Projet
+# 2. Client
+# 3. Backlog
+# 4. Intégration
+# 5. Sprints
+
 # Outils d'organisation
 
 * [Trello](https://trello.com/b/6JhS7omY/potagenial)
