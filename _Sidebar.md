@@ -31,9 +31,22 @@
 
 # 5. Sprints
 
+* Sprint Planning Meeting
+* Daily Scrum Meeting
+* Sprint Review
+* Sprint Retrospective
+
 # 6. Technologie
 
+* Backend 
+* Frontend 
+* ...
+
 # 7. Architecture / Schémas
+
+* Les bases du projet
+* Bonnes pratiques utilisées
+* Structure Backend
 
 # 8. Testing
 
