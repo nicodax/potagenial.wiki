@@ -7,6 +7,11 @@
 * Vidéo de présentation
 
 # 1. Projet
+
+* Objectif du projet
+* Maquettes et schémas
+* Contraintes techniques
+
 # 2. Client
 # 3. Backlog
 # 4. Intégration
