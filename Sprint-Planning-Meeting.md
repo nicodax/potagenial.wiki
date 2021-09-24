@@ -23,7 +23,7 @@ Nous avons également discuter lors du Sprint du matériel électronique. En eff
 
 _____
 
-### Amélioration après le Sprint
+### Améliorations après le Sprint
 
 Quelques modifications doivent être apporté compte tenu des remarques lors Sprint; 
 
