@@ -14,10 +14,10 @@
 
 # 2. Client
 
-* Description du client
-* Description des utilisateurs cibles
-* Réunions avec le client
-* Notes des réunions 
+* [[Description du client]]
+* [[Description des utilisateurs cibles]]
+* [[Réunions avec le client]]
+* [[Notes des réunions]]
 
 # 3. Backlog
 
