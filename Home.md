@@ -11,5 +11,5 @@
   Professeur : Julien CASTIAUX, Laurent SCHALKWIJK, Louis VAN DORMAEL, Marie-Noël VROMAN.
 </p>
 <p align="center">
-  Année académique 2020-2021
+  Année académique 2021-2022
 </p>
