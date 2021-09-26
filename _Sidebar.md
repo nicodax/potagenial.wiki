@@ -3,7 +3,7 @@
 * [[Application]]
 * [[Gestionnaire de sources]]
 * [[Gestionnaire de tâches]]
-* [[Gestionnaire de temps]](https://clockify.me/projects/6148f78f877a9325e83dd692/edit#status)
+* [[Gestionnaire de temps]]
 * [[Vidéo de présentation]]
 
 # 1. Projet
