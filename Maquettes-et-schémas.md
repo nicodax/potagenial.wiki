@@ -12,5 +12,5 @@
 ## Maquette du potager : 
 
 * ### Maquette du bac
-<img src="https://imgur.com/qkS7zJJ.jpg" alt="Maquette du bac potagenial" width="300"/>
+<img src="https://imgur.com/qkS7zJJ.jpg" alt="Maquette du bac potagenial" width="500"/>
 
