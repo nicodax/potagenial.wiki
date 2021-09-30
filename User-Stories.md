@@ -188,7 +188,7 @@ En tant qu'utilisateur, j'aimerai avoir une sécurité des données utilisateur 
 </details>
 
 <h4>
-    <code>US - 403</code> Sécurité transfert de données
+    <code>US 22 - 114</code> Profils des clients
 </h4>
 
 En tant qu'utilisateur, j'aimerai avoir un transfert de données sécurisé pour éviter les fuites et détournements de données.
