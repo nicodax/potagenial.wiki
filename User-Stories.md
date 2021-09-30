@@ -15,7 +15,7 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
 <details>
-    > Description
+> Description
 >> Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
 
 Les images apparaîtront grâce à un système de caméra connectée. Cette caméra possède une adresse IP. Grâce à une communication entre la caméra et le vps via les adresses IP nous récupérerons les images en direct sur le vps.
