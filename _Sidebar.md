@@ -90,15 +90,8 @@
 
 # Cahier des Charges
 
-* [[Présentation du client]]
-* [[Présentation du projet]]
-* [[Objectif du client]]
-* [[Intervenants]]
-* [[Cibles et utilisateurs]]
 * [[Demandes fonctionnelles]]
-* [[Contraintes]]
-* [[Charte graphique et ergonomique]]
-* [[Maquettes]]
+
 * [[Enveloppe budgétaire]]
 
 # Frontend
