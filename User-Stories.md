@@ -24,14 +24,30 @@ En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 </details>
 
 <h4>
-    <code>US - 103</code> Dashboard
+    <code>US 3 - 102</code> Sign-in
 </h4>
 
-En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un accès rapide et simple aux fonctionnalités.
+En tant que utilisateur, j'aimerai avoir une page d'inscription pour pouvoir m'inscrire sur l'application.
 
 <details>
-    tmp
+    Une page sign-in permettra à un utilisateur de s'inscrire sur l'application,
+un formulaire composé de : pseudo, mot de passe, nom, prénom, date de naissance, e-mail, sexe, adresse, ville, code postal.
+
+le mot de passe contiendra des conditions : 8 caractères minimum, doit contenir une majuscule, un chiffre et un caractère spécial.
+
+le e-mail : contiendra une vérification pour savoir si le mail n'a pas déjà été utilisé, une requête sera envoyé à la data base.
+
+le sexe seront des boutons radio pour homme ou femme.
+
+date de naissance sera un calendrier permettant de choisir ca date de naissance.
+
+tous les champs seront obligatoire.
+
+le formulaire contiendra une dernière condition pour le faire valider, tout les champs input devront être remplis ainsi que respecter les conditions précédentes.
 </details>
+
+> Critère d'acceptation
+>> En tant que utilisateur, j'aimerai avoir un formulaire me permettant de m'inscrire sur l'application en toute sécurité, avec des critères de vérification tel que une adresse e-mail déjà utilisé.
 
 <h4>
     <code>US - 104</code> Contact admin pour login/signin
