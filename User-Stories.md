@@ -9,13 +9,19 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 </details>
 
 <h4>
-    <code>US - 102</code> Signin
+    <code>US 2 - 107</code> Live camera
 </h4>
 
-En tant que utilisateur, j'aimerai avoir une page d'inscription pour pouvoir m'inscrire sur l'application.
+En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
 <details>
-    tmp
+    Description
+Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
+
+Les images apparaîtront grâce à un système de caméra connectée. Cette caméra possède une adresse IP. Grâce à une communication entre la caméra et le vps via les adresses IP nous récupérerons les images en direct sur le vps.
+
+Critères d'acceptation
+En tant qu'utilisateur je m'attends à voir en direct des images de mon potager sur l'application à tout moment de la journée.
 </details>
 
 <h4>
