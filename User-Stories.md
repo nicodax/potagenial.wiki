@@ -1,5 +1,5 @@
 <h4>
-    <code>US 1 - 103</code> _Dashboard_
+    <code>US 1 - 103</code> Dashboard
 </h4>
 
 En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un accès rapide et simple aux fonctionnalités.
@@ -15,8 +15,8 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
 <details>
-> Description
->> Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
+# Description
+- Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
 
 Les images apparaîtront grâce à un système de caméra connectée. Cette caméra possède une adresse IP. Grâce à une communication entre la caméra et le vps via les adresses IP nous récupérerons les images en direct sur le vps.
 
