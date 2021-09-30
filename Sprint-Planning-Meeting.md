@@ -11,7 +11,7 @@
 
 ### User Stories
 
-Un backlog a été mis en place dans le <a href="https://trello.com/b/6JhS7omY/potagenial">Trello</a>. Les US ont été triées par ordre d'importance. Pour le groupe il fallait que les US prioritaires soient celles liées d'abord au développement de l'application (le software). C'est ainsi que nous avons choisit de démarrer les 6 premières US.
+Un backlog a été mis en place dans le <a href="https://trello.com/b/6JhS7omY/potagenial">Trello</a>. Les US ont été triées par ordre d'importance. Pour le groupe il fallait que les US prioritaires soient celles liées d'abord au développement de l'application (le software). C'est ainsi que nous avons choisit de démarrer les 6 premières US. Nous avons ensuite définit en heure le temps de travail de chaque US.
 
 ______
 
