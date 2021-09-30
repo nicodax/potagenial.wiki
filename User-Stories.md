@@ -5,7 +5,7 @@
 En tant que utilisateur, j'aimerai avoir une page de login pour me connecter à mon compte.
 
 <details>
-    tmp
+    
 </details>
 
 <h4>
