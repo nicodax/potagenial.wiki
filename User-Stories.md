@@ -14,15 +14,12 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 
 En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
-> Description
->> Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
+<details>
+Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
+</details>
 
 > Critères d'acceptation
 >> En tant qu'utilisateur je m'attends à voir en direct des images de mon potager sur l'application à tout moment de la journée.
-<details>
-
-</details>
-
 <h4>
     <code>US 3 - 102</code> Sign-in
 </h4>
