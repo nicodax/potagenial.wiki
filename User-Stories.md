@@ -47,13 +47,14 @@ le formulaire contiendra une dernière condition pour le faire valider, tout les
 >> En tant que utilisateur, j'aimerai avoir un formulaire me permettant de m'inscrire sur l'application en toute sécurité, avec des critères de vérification tel que une adresse e-mail déjà utilisé.
 
 <h4>
-    <code>US - 104</code> Contact admin pour login/signin
+    <code>US 4 - 101</code> Login
 </h4>
 
-En tant que utilisateur, j'aimerai pourvoir contacter le support en cas de problème de connexion ou d'inscription sur l'application.
+En tant que utilisateur, j'aimerai avoir une page de login pour me connecter à mon compte.
 
 <details>
-    tmp
+Une page login contenant un input pseudo et mot de passe permettra à l'utilisateur de se connecter à l'application, des requêtes seront envoyé à la data base pour vérifier les inputs, une fois la vérification bien terminé
+l'utilisateur chargera une nouvelle page qui sera le Dashboard, en cas de mauvaise vérification un message d'erreur s'affichera "mot de passe ou pseudo incorrect"
 </details>
 
 <h4>
