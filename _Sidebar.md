@@ -86,7 +86,7 @@
 * [[Rôles]]
 * [[Pratiques GitHub & Trello]]
 
-# [[User Stories]]
+
 
 # Cahier des Charges
 
