@@ -86,12 +86,9 @@
 * [[Rôles]]
 * [[Pratiques GitHub & Trello]]
 
-
-
 # Cahier des Charges
 
 * [[Demandes fonctionnelles]]
-
 * [[Enveloppe budgétaire]]
 
 # Frontend
@@ -123,7 +120,3 @@
 * [[Analyse du service VoIP]]
 * [[Documentation du service VoIP]]
 * [[Sécurisation du service VoIP]]
-
-# Tests
-
-* [[Tests unitaires]]
