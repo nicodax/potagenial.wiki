@@ -4,9 +4,9 @@
 
 En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un accès rapide et simple aux fonctionnalités.
 
-<details>
+<description>
     
-</details>
+</description>
 
 <h4>
     <code>US 2 - 107</code> Live camera
