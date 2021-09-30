@@ -21,13 +21,13 @@
 
 # 3. Backlog
 
-* Description des types d'utilisateurs
-* User stories
-* Description User stories
+* [[Description des types d'utilisateurs]]
+* [[User stories]]
+* [[Description User stories]]
 
 # 4. Intégration
 
-* Les aspects "intégration"
+* [[Les aspects "intégration"]]
 
 # 5. Sprints
 
@@ -38,15 +38,15 @@
 
 # 6. Technologie
 
-* Backend 
-* Frontend 
+* [[Backend]]
+* [[Frontend]]
 * ...
 
 # 7. Architecture / Schémas
 
-* Les bases du projet
-* Bonnes pratiques utilisées
-* Structure Backend
+* [[Les bases du projet]]
+* [[Bonnes pratiques utilisées]]
+* [[Structure Backend]]
 
 # 8. Testing
 
