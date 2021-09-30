@@ -47,20 +47,32 @@
 * [[Les bases du projet]]
 * [[Bonnes pratiques utilisées]]
 * [[Structure Backend]]
+* [[DB]]
+* [[API]]
+* [[Fonctionnements intéressants du projet]]
 
 # 8. Testing
+* [[Tests unitaires]]
+* [[Tests d'intégration]]
+* [[Tests End 2 End]]
 
 # 9. Sécurité
+* [[Sécurité]]
 
 # 10. Devops
+* [[Réalisations]]
 
 # 11. GDPR
+* [[Réflexions et mesures mises en place]]
 
 # 12. RSE
+* [[Réflexions, analyses et actions]]
 
 # 13. A mettre en avant
+* [[Aspects]]
 
 # 14. Manuel d'installation
+* [[Installation]]
 
 # 15. Ressources
 
