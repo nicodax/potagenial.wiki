@@ -128,19 +128,103 @@ l'utilisateur chargera une nouvelle page qui sera le Dashboard, en cas de mauvai
 -------
 
 <h2>
-    US - 105 Support personnel
+   US 5 - 104: Mot de passe oublié
 </h2>
 
-En tant que utilisateur, j'aimerai avoir accès a un support personnel pour régler les éventuels problèmes (en cas de problèmes).
+En tant que utilisateur, j'aimerai pourvoir récupérer mon mot de passe en cas d'oublie afin de pouvoir me connecter à l'application.
 
 <details>
-    tmp
 </details>
 
 ------
 
 <h2>
-    US - 106: Service statistiques
+    US 6- 111: Compte personnel
+</h2>
+
+<details>
+
+En tant q'utilisateur, j'aimerai avoir accès à mes propres informations et les modifier afin de les mettre à jour en cas de changement.
+
+> Utilisateur: client*
+
+
+<h3> Description </h3>
+
+Lorsque l'utilisateur sera enregistré et connecté il pourra accéder à ses information via le lien Profil. Sur cette page il pourra y retrouver ;
+
+* Son nom, prénom,
+
+* Sa date de naissance,
+
+* Son adresse mail,
+
+* Son numéro de téléphone,
+
+* Son adresse
+
+* Ses produits achetés sur le e-shop
+
+Il pourra modifier toutes ces informations (sauf ses produits) via un bouton "Modifier". Une fois cliqué, les champs des informations seront accessible et modifiable. Lorsqu'il aura cliqué sur le bouton "Enregistrer" toutes les modifications seront mises à jour dans la base de données. 
+
+<h3> Critères d'acceptation </h3>
+
+En tant qu'utilisateur je m'attends à voir mes informations sur la page Profil et de pouvoir les modifier et enregistrer.
+
+</details>
+
+----
+
+<h2>
+    US 7 - 105 Support personnel
+</h2>
+
+En tant que utilisateur, j'aimerai avoir accès a un support personnel pour régler les éventuels problèmes (en cas de problèmes).
+
+<details>
+
+> Utilisateur: client*
+> Estimation du temps: 10h*
+
+<h3> Description </h3>
+
+Lorsque l'utilisateur sera connecté il pourra cliqué sur le bouton "Support Personnel" du Dashboard et accéder à une page. Cette page lui permettra de contacter l'administrateur via un bouton "Formulaire de contact" ou via un bouton "Chat live". 
+
+* Dans le formulaire de contact il pourra remplir les champs "sujet" et "description". Grâce à un bouton "Envoyer" le formulaire sera envoyé à l'adresse de l'administrateur (déjà présente dans la base de donnée). Ce formulaire de contact arrivera sous forme de mail à m'administrateur avec le nom, l'adresse mail et la demande du client.
+
+* Le chat live lui permettra de communiquer directement avec l'administrateur (si ce dernier est connecté) avec les échanges de messages instantanés.
+
+<h3> Critères d'acceptation </h3>
+
+* En tant qu'utilisateur lorsque je rencontre un soucis ou lorsque j'ai une question, je m'attends à pouvoir contacter l'administrateur de manière simple et rapide. 
+
+* En tant qu'utilisateur, lorsque j'envoie mon formulaire de contact via le bouton "Envoyer" je m'attends à avoir un message de confirmation indiquant que le message à bien été transféré. 
+
+
+* En tant qu'utilisateur je m'attends à pouvoir accéder au chat et d'échanger des messages avec l'administrateur. Je verrai apparaître mon nom et celui de l'administrateur dans le chat. 
+
+<h3> Cas d'erreurs </h3>
+
+* En cas d'erreur lors de l'envoie de formulaire un message apparaître en indiquant que les message n'a pas pu être transféré et qu'il faudra essayer plus tard. Si l'erreur est du à un problème de connexion avec les mails le client ne recevra pas d'indication à ce sujet.
+
+* En cas d'erreur lors du chat, un message indiquant que la communication a échouée apparaîtra dans le chat en rouge. 
+
+Dans les deux cas, l'administrateur ne recevra pas les demandes du client. 
+
+<h3> Prérequis </h3>
+
+* Avoir les informations du client dans la DB
+
+* Avoir un API permettant d'accéder au formulaire et au chat
+
+* Avoir un frontend avec les boutons et les liens vers les pages
+
+</details>
+
+------
+
+<h2>
+    US 8 - 106: Service statistiques
 </h2>
 
 En tant que utilisateur, j'aimerai avoir un affichage des données de mon potager (ex : température extérieure , température du sols, humidité , dernière heure d'arrosage).
@@ -152,10 +236,22 @@ En tant que utilisateur, j'aimerai avoir un affichage des données de mon potage
 -------
 
 <h2>
-    US - 107: Live caméra
+    US 9 - 303: Arrosoir
 </h2>
 
-En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
+En tant qu'utilisateur, j'aimerai avoir un arrosoir automatique pour pouvoir arroser mon potager à distance.
+
+<details>
+    tmp
+</details>
+
+-------
+
+<h2>
+    US 10 - 305: Matériel potager
+</h2>
+
+En tant qu'utilisateur, j'aimerai avoir un bac, des graines et tout le matériel adéquat afin de faire un vrai potager.
 
 <details>
     tmp
@@ -164,19 +260,7 @@ En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 ------
 
 <h2>
-    US - 108: Settings outils
-</h2>
-
-En tant qu'utilisateur, j'aimerai avoir accès aux paramètres de l'application afin de modifier mes données ou la fréquence d'arrosage.
-
-<details>
-    tmp
-</details>
-
-------
-
-<h2>
-    US - 109: e-shop
+    US 11 - 109: e-shop
 </h2>
 
 En tant que utilisateur, j'aimerai avoir accès a un shop permettant d'acheter des graines.
@@ -188,16 +272,16 @@ En tant que utilisateur, j'aimerai avoir accès a un shop permettant d'acheter d
 ------
 
 <h2>
-    US - 203: Payement sécurisé
+    US 12 - 301: Thermomètre
 </h2>
 
-En tant qu'utilisateur, j'aimerai avoir un moyen de payement sécurisé afin de payer mes achats.
+En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour rester informer de la température.
 
 <details>
     tmp
 </details>
 
--------
+------
 
 <h2>
     US - 301: Thermomètre
@@ -211,56 +295,71 @@ En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour re
 
 ------
 
+
+
 <h2>
-    US - 302: Sonde arduino
+    US 13 - 302: Get température
 </h2>
 
-En tant qu'utilisateur, j'aimerai avoir une sonde Arduino dans mon potager afin de rester informé de l'humidité.
+En tant qu'utilisateur, j'aimerai avoir une sonde dans mon potager afin de rester informé de température.
 
 <details>
-    tmp
+
+<h3> Description </h3>
+
+Une sonde permettra de savoir la température ainsi que la température du sols, ses information seront envoyé depuis la sonde et récupéré par l'API afin de les afficher dans les statistique dans statistique qui se trouve dans le Dashboard.
+
+L'affichage sera simple et claire, le titre suivit des statistiques, les titres seront température du sols et température.
+
+<h3> Critère d'acceptation </h3>
+
+
+En tant qu'utilisateur j'aimerai voir les statistiques de mon potager, affiché avec des valeurs fiables en constance, avec un affichage rapide et claire.
+Les températures seront affiché en degré celsius.
 </details>
 
 ------
 
+
 <h2>
-    US - 303: Arrosoir
+    US 14- 203: Payement sécurisé
 </h2>
 
-En tant qu'utilisateur, j'aimerai avoir un arrosoir automatique pour pouvoir arroser mon potager à distance.
+En tant qu'utilisateur, j'aimerai avoir un moyen de payement sécurisé afin de payer mes achats.
 
 <details>
     tmp
 </details>
 
-----
+-------
 
 <h2>
-    US - 304: Caméra
+    US 15- 108: Settings outils
 </h2>
 
-En tant qu'utilisateur, j'aimerai avoir une caméra pour pouvoir observer mon potager à distance.
+En tant qu'utilisateur, j'aimerai avoir accès aux paramètres de l'application afin de les données liées à la température ou la fréquence d'arrosage.
 
 <details>
-    tmp
+   
+> Utilisateur: client*
+
 </details>
+
+-------
+
+
+ >   US - 302: Sonde Arduino
+
+> tant qu'utilisateur, j'aimerai avoir une sonde Arduino dans mon potager afin > de rester informé de l'humidité.
+
+> <details>
+    tmp
+> </details>
 
 ------
 
 <h2>
-    US - 305: Matériel potager
-</h2>
-
-En tant qu'utilisateur, j'aimerai avoir un bac, des graines et tout le matériel adéquat afin de faire un vrai potager.
-
-<details>
-    tmp
-</details>
-
-------
-
-<h2>
-    US - 401: Sécurité accès réseau
+    US 16 - 401: Sécurité accès réseau
 </h2>
 
 En tant qu'utilisateur, j'aimerai avoir un accès au réseau sécurisé pour éviter les intrusions des utilisateurs malveillants.
@@ -272,7 +371,7 @@ En tant qu'utilisateur, j'aimerai avoir un accès au réseau sécurisé pour év
 ------
 
 <h2>
-    US - 402: Sécurité données utilisateur
+    US 17 - 402: Sécurité données utilisateur
 </h2>
 
 En tant qu'utilisateur, j'aimerai avoir une sécurité des données utilisateur afin d'éviter les fuites de données.
@@ -283,17 +382,99 @@ En tant qu'utilisateur, j'aimerai avoir une sécurité des données utilisateur 
 
 -----
 
+<h2> 
+   US 18 - 403: Sécurité transfert de données
+</h2>
+
+En tant qu'administrateur, j'aimerai avoir un transfert de données sécurisé pour éviter les fuites et détournements de données.
+
+<details>
+
+> Utilisateur: administrateur*
+
+</details>
+
+-----
+
+<h2> 
+   US 19 - 110: Dashboard administrateur
+</h2>
+
+En tant qu'administrateur de l'application, je souhaite avoir un Dashboard afin d'accéder à différentes fonctionnalités de mon application.
+
+<details>
+
+> Utilisateur: administrateur*
+
+<h3> Description </h3>
+
+Une fois l'administrateur connecté à son compte, il aura accès à l'application en tant qu'administrateur. Ce compte lui permettra d'avoir un Dashboard différent. Sur ce Dashboard il pourra accéder aux différents pages via des bouton-icon;
+
+* Une page "Modifier le e-shop
+
+* Une page "Liste des clients"
+
+* Une page "Messages"
+
+<h3> Critère d'acceptation </h3>
+
+En tant qu'administrateur je m'attends à avoir un Dashboard différent de mes clients.
+En tant qu'administrateur je m'attends à pouvoir accéder à différentes sections de l'application via des boutons du Dashboard. 
+
+</details>
+
+-----
+
+<h2> 
+   US 20 - 112: Modification du e-shop
+</h2>
+
+En tant qu'administrateur de l'application, je souhaite pouvoir modifier le e-shop afin de le laisser à jour pour mes clients.
+
+<details>
+
+> Utilisateur: administrateur*
+
+</details>
+
+-----
+
 <h2>
+   US 21 - 113: Contact avec les clients
+</h2>
+
+En tant qu'administrateur de l'application, je souhaite avoir un espace de contact avec mes clients afin de pouvoir répondre à leurs questions.
+
+
+<details>
+
+> Utilisateur: administrateur
+
+</details>
+
+-----
+
+<h2> 
     US 22 - 114: Profils des clients
 </h2>
 
-En tant qu'utilisateur, j'aimerai avoir un transfert de données sécurisé pour éviter les fuites et détournements de données.
+En tant qu'administrateur de l'application je souhaite pouvoir accéder à une liste de mes clients afin d'avoir un visuel de mes clients.
 
 <details>
-    tmp
+
+> Utilisateur: administrateur*
+
+<h3> Description </h3>
+
+Lorsque l'administrateur voudra avoir accès au profil d'un de ces clients, il va devoir se rendre sur son Dashboard, sur le bouton "Profil des clients". Via ce bouton, une liste des clients va s'afficher, ainsi qu'une barre de recherche. Lorsque l'administrateur choisit le client, le profil de ce dernier va s'ouvrir.
+
+Pour chaque client, l'administrateur aura ses informations pour le contacter ainsi que les achats que celui-ci a fait.
+
+<h3> Critères d'acceptation </h3>
+
 </details>
 
-------
+
 
 ## Codes numériques
 
