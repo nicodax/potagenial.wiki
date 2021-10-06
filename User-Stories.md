@@ -1,6 +1,6 @@
-<h4>
-    <code>US 1 - 103</code> Dashboard
-</h4>
+<h2>
+    US 1 - 103: Dashboard
+</h2>
 
 En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un accès rapide et simple aux fonctionnalités.
 
