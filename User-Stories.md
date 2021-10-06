@@ -139,8 +139,6 @@ En tant que utilisateur, lorsque j'oublie mon mot de passe, j'aimerais avoir acc
 
 <details>
 
-====
-
 *Utilisateur: client"
 *Estimation du temps: 5h*
 *Responsable : Daxhelet Nicolas
