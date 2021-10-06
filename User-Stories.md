@@ -231,10 +231,43 @@ Dans les deux cas, l'administrateur ne recevra pas les demandes du client.
     US 8 - 106: Service statistiques
 </h2>
 
-En tant que utilisateur, j'aimerai avoir un affichage des données de mon potager (ex : température extérieure , température du sols, humidité , dernière heure d'arrosage).
+En tant que utilisateur, j'aimerai avoir accès a un panneau de configuration me permettant consulter les constantes de mon potagenial et d'ajuster les réglages de mes outils.
 
 <details>
-    tmp
+*Estimation du temps: 10h*
+*Responsable : Daxhelet Nicolas (US personelle)
+
+### Description
+
+Une fois l'utilisateur connecté, il peut sélectionner l'activité *Outils* du dashboard pour être mené à un tableau de configuration. 
+
+Celui-ci affiche les variables du potagenial de l'utilisateur :
+* Température ambiante
+* Température et humidité du sol
+* Dernière heure d'arosage et quantité d'eau administrée
+
+De plus, il donne accès aux réglages des appareils associés au compte utilisateur :
+* Identification et diffusion temps réel de la caméra
+* Identification et réglages de la sonde
+* Réglages de la fréquence d'arosage
+
+### Critères d'acceptation
+
+* En tant qu'utilisateur, lorsque je suis propriétaire d'un potagénial, je m'attends à avoir un contrôle sur la fréquence d'arosage et la température de son environnement.
+* En tant qu'utilisateur, lorsque je désire consulter les variables ou les paramètres de mon potagenial, je m'attends à pouvoir y accéder facilement depuis le dashboard.
+* En tant qu'utilisateur, lorsque je suis connecté à mon activité *Outils*, je m'attends à avoir un visuel sur mon potagenial, au travers d'une caméra.
+
+### Cas d'erreurs
+
+* En cas d'erreur de connexion à la caméra ou d'affichage des variables, je m'attends à trouver facilement un bouton de contact aux techniciens
+
+### Prérequis
+
+* Être connecté à un compte utilisateur disposant d'un potagenial
+
+* Disposer de matériel hardware installé sur un potagenial
+
+* Disposer d'un dashboard (main activity)
 </details>
 
 -------
