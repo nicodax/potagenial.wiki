@@ -94,7 +94,8 @@ En tant qu'utilisateur je m'attends à voir en direct des images de mon potager 
 En tant que utilisateur, j'aimerai avoir une page d'inscription pour pouvoir m'inscrire sur l'application.
 
 <details>
-    Une page sign-in permettra à un utilisateur de s'inscrire sur l'application,
+    
+Une page sign-in permettra à un utilisateur de s'inscrire sur l'application,
 un formulaire composé de : pseudo, mot de passe, nom, prénom, date de naissance, e-mail, sexe, adresse, ville, code postal.
 
 le mot de passe contiendra des conditions : 8 caractères minimum, doit contenir une majuscule, un chiffre et un caractère spécial.
@@ -108,10 +109,13 @@ date de naissance sera un calendrier permettant de choisir ca date de naissance.
 tous les champs seront obligatoire.
 
 le formulaire contiendra une dernière condition pour le faire valider, tout les champs input devront être remplis ainsi que respecter les conditions précédentes.
-</details>
 
-> Critère d'acceptation
->> En tant que utilisateur, j'aimerai avoir un formulaire me permettant de m'inscrire sur l'application en toute sécurité, avec des critères de vérification tel que une adresse e-mail déjà utilisé.
+
+<h3> Critère d'acceptation </h3>
+
+En tant que utilisateur, j'aimerai avoir un formulaire me permettant de m'inscrire sur l'application en toute sécurité, avec des critères de vérification tel que une adresse e-mail déjà utilisé.
+
+</details>
 
 -------
 <h2>
@@ -284,20 +288,6 @@ En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour re
 ------
 
 <h2>
-    US - 301: Thermomètre
-</h2>
-
-En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour rester informer de la température.
-
-<details>
-    tmp
-</details>
-
-------
-
-
-
-<h2>
     US 13 - 302: Get température
 </h2>
 
@@ -346,17 +336,6 @@ En tant qu'utilisateur, j'aimerai avoir accès aux paramètres de l'application 
 </details>
 
 -------
-
-
- >   US - 302: Sonde Arduino
-
-> tant qu'utilisateur, j'aimerai avoir une sonde Arduino dans mon potager afin > de rester informé de l'humidité.
-
-> <details>
-    tmp
-> </details>
-
-------
 
 <h2>
     US 16 - 401: Sécurité accès réseau
