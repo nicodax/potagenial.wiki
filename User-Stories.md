@@ -149,9 +149,11 @@ En tant que utilisateur, j'aimerai avoir un affichage des données de mon potage
     tmp
 </details>
 
-<h4>
-    <code>US - 107</code> Live caméra
-</h4>
+-------
+
+<h2>
+    US - 107: Live caméra
+</h2>
 
 En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
@@ -159,9 +161,11 @@ En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
     tmp
 </details>
 
-<h4>
-    <code>US - 108</code> Settings outils
-</h4>
+------
+
+<h2>
+    US - 108: Settings outils
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir accès aux paramètres de l'application afin de modifier mes données ou la fréquence d'arrosage.
 
@@ -169,9 +173,11 @@ En tant qu'utilisateur, j'aimerai avoir accès aux paramètres de l'application 
     tmp
 </details>
 
-<h4>
-    <code>US - 109</code> e-shop
-</h4>
+------
+
+<h2>
+    US - 109: e-shop
+</h2>
 
 En tant que utilisateur, j'aimerai avoir accès a un shop permettant d'acheter des graines.
 
@@ -179,9 +185,11 @@ En tant que utilisateur, j'aimerai avoir accès a un shop permettant d'acheter d
     tmp
 </details>
 
-<h4>
-    <code>US - 203</code> Payement sécurisé
-</h4>
+------
+
+<h2>
+    US - 203: Payement sécurisé
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un moyen de payement sécurisé afin de payer mes achats.
 
@@ -189,9 +197,11 @@ En tant qu'utilisateur, j'aimerai avoir un moyen de payement sécurisé afin de 
     tmp
 </details>
 
-<h4>
-    <code>US - 301</code> Thermomètre
-</h4>
+-------
+
+<h2>
+    US - 301: Thermomètre
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour rester informer de la température.
 
@@ -199,9 +209,11 @@ En tant qu'utilisateur, j'aimerai avoir un thermomètre dans mon potager pour re
     tmp
 </details>
 
-<h4>
-    <code>US - 302</code> Sonde arduino
-</h4>
+------
+
+<h2>
+    US - 302: Sonde arduino
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir une sonde Arduino dans mon potager afin de rester informé de l'humidité.
 
@@ -209,9 +221,11 @@ En tant qu'utilisateur, j'aimerai avoir une sonde Arduino dans mon potager afin 
     tmp
 </details>
 
-<h4>
-    <code>US - 303</code> Arrosoire
-</h4>
+------
+
+<h2>
+    US - 303: Arrosoir
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un arrosoir automatique pour pouvoir arroser mon potager à distance.
 
@@ -219,9 +233,11 @@ En tant qu'utilisateur, j'aimerai avoir un arrosoir automatique pour pouvoir arr
     tmp
 </details>
 
-<h4>
-    <code>US - 304</code> Caméra
-</h4>
+----
+
+<h2>
+    US - 304: Caméra
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir une caméra pour pouvoir observer mon potager à distance.
 
@@ -229,9 +245,11 @@ En tant qu'utilisateur, j'aimerai avoir une caméra pour pouvoir observer mon po
     tmp
 </details>
 
-<h4>
-    <code>US - 305</code> Matériel potager
-</h4>
+------
+
+<h2>
+    US - 305: Matériel potager
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un bac, des graines et tout le matériel adéquat afin de faire un vrai potager.
 
@@ -239,9 +257,11 @@ En tant qu'utilisateur, j'aimerai avoir un bac, des graines et tout le matériel
     tmp
 </details>
 
-<h4>
-    <code>US - 401</code> Sécurité accès réseau
-</h4>
+------
+
+<h2>
+    US - 401: Sécurité accès réseau
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un accès au réseau sécurisé pour éviter les intrusions des utilisateurs malveillants.
 
@@ -249,9 +269,11 @@ En tant qu'utilisateur, j'aimerai avoir un accès au réseau sécurisé pour év
     tmp
 </details>
 
-<h4>
-    <code>US - 402</code> Sécurité données utilisateur
-</h4>
+------
+
+<h2>
+    US - 402: Sécurité données utilisateur
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir une sécurité des données utilisateur afin d'éviter les fuites de données.
 
@@ -259,15 +281,19 @@ En tant qu'utilisateur, j'aimerai avoir une sécurité des données utilisateur 
     tmp
 </details>
 
-<h4>
-    <code>US 22 - 114</code> Profils des clients
-</h4>
+-----
+
+<h2>
+    US 22 - 114: Profils des clients
+</h2>
 
 En tant qu'utilisateur, j'aimerai avoir un transfert de données sécurisé pour éviter les fuites et détournements de données.
 
 <details>
     tmp
 </details>
+
+------
 
 ## Codes numériques
 
