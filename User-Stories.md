@@ -135,9 +135,41 @@ l'utilisateur chargera une nouvelle page qui sera le Dashboard, en cas de mauvai
    US 5 - 104: Mot de passe oublié
 </h2>
 
-En tant que utilisateur, j'aimerai pourvoir récupérer mon mot de passe en cas d'oublie afin de pouvoir me connecter à l'application.
+En tant que utilisateur, lorsque j'oublie mon mot de passe, j'aimerais avoir accès à une procédure de renouvellement du mot de passe maître.
 
 <details>
+
+====
+
+*Utilisateur: client"
+*Estimation du temps: 5h*
+*Responsable : Daxhelet Nicolas
+
+### Description
+
+Dans l'activité *Sign in*, en dessous du formulaire de connection, se trouve un lien *mot de passe oublié ?*
+
+Ce lien mène à un formulaire permettant d'entrer son adresse email pour obtenir un code temporaire pour accéder à un formulaire protégé visant à modifier les mot de passe maître des comptes utilisateurs.
+
+### Critères d'acceptation
+
+* En tant qu'utilisateur, j'ai accès à un lien *mot de passe oublié?* dans mon écran de connection.
+
+* En tant qu'utilisateur, cliquer sur le lien *mot de passe oublié* m'amène à un premier formulaire me demandant d'introduire mon adresse email.
+
+* En tant qu'utilisateur, envoyer mon adresse mail dans le premier formulaire me permet de reçevoir, par mail un code secret temporaire
+
+* En tant qu'utilisateur, encoder mon code secret temporaire me donne accès à  un deuxieme formulaire me permettant d'entrer un nouveau mot de passe et puis de le confirmer
+
+* En tant qu'utilisateur, après avoir suivi la procédure de modification de mot de passe, je m'attends à pouvoir me log in avec mon nouveau mot de passe
+
+### Prérequis
+
+
+* Il existe une activité *Log In* sur l'application
+
+* Il existe une API permettant la récupération d'informations sur un utilisateur et la modification de ces informations
+
 </details>
 
 ------
@@ -234,8 +266,10 @@ Dans les deux cas, l'administrateur ne recevra pas les demandes du client.
 En tant que utilisateur, j'aimerai avoir accès a un panneau de configuration me permettant consulter les constantes de mon potagenial et d'ajuster les réglages de mes outils.
 
 <details>
-*Estimation du temps: 10h*
-*Responsable : Daxhelet Nicolas (US personelle)
+
+_Estimation du temps: 10h_
+
+_Responsable : Daxhelet Nicolas (US personelle)_
 
 ### Description
 
