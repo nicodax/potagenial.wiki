@@ -6,6 +6,52 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 
 <details>
 
+Utilisateur: client
+
+Details
+
+Le Dashboard dans le cadre de notre projet nous sert de fenêtre principale contenant les différents boutons de fonctionnalités du projet.
+Dans cette page nous trouverons principalement:
+
+- le bouton de Login/Logout qui dirigera vers la page de login du client où il pourra se connecté et se déconnecté si besoin est.
+
+    - le bouton **Register** qui dirigera le client vers la page d'inscription.
+
+    - le bouton **Settings** pour modifier la fréquence d'arrose et la temperature de reference
+
+    -le bouton Camera qui donnera une vue sur le potage en direct
+
+    - le bouton Services qui permet d'avoir des services qui concernent son bake 
+
+    - le bouton profil qui contient les informations relatives au client
+
+    -le bouton Notifications qui perme d'avoir accès aux notifications
+
+    - le bouton contact qui permet d'entrer en contact avec l'admin en cas d'éventuels problèmes
+
+    -le bouton E-shop qui dirigera vers la page où se trouvent les différents produits lié au potage ( graine, bac, ...)
+Critères d'acceptation
+
+En tant que client, j'aimerai après m'être inscrit avoir un dashboard qui me permettra d'avoir une vue et un accès sur les différents services et fonctionnalité que m'offre l'application.
+
+Scénario 1: 
+lorsque j'appuie sur le bouton Dashboard, j'ai les boutons:
+- Logout: lorsque j'appuie ce bouton il me dirige vers la page de déconnexion afin que je puisse me déconnecté
+
+ - Settings: lorsque j'appuie sur ce bouton, j'accède à la page des paramètres c'est à dire je sais voir les informations liées à la température et à l'humidité de la terre
+
+ - Camera: lorsque j'appuie ce bouton, je sais voir la plante en direct
+
+ - Services: ce bouton me permettra après avoir appuyé dessus d'avoir accès  aux services offerts relatif à l'entretient et à la présentation de mon bac
+
+ - Profil : Ce bouton me permet d'avoir accès à mes données personnelles ; c'est mon espace en tant que propriétaire d'un bac.
+
+ - Notifications: lorsque j'appuie sur ce bouton,  je sais voir mes notifications.
+
+ - Contact: ce bouton me permet en cas d'aide de contacter le service d'aide.
+
+ - E-shop: Lorsque j'appuie sur ce bouton, j'ai accès aux 
+
 </details>
 
 <h4>
