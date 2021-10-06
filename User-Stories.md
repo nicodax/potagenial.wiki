@@ -6,14 +6,14 @@ En tant que utilisateur j'aimerai avoir un Dashboard qui me permettra d'avoir un
 
 <details>
 
-Utilisateur: client
+> Utilisateur: client
 
-Details
+'''Description '''
 
 Le Dashboard dans le cadre de notre projet nous sert de fenêtre principale contenant les différents boutons de fonctionnalités du projet.
 Dans cette page nous trouverons principalement:
 
-- le bouton de Login/Logout qui dirigera vers la page de login du client où il pourra se connecté et se déconnecté si besoin est.
+    - le bouton de Login/Logout qui dirigera vers la page de login du client où il pourra se connecté et se déconnecté si besoin est.
 
     - le bouton **Register** qui dirigera le client vers la page d'inscription.
 
@@ -30,7 +30,8 @@ Dans cette page nous trouverons principalement:
     - le bouton contact qui permet d'entrer en contact avec l'admin en cas d'éventuels problèmes
 
     -le bouton E-shop qui dirigera vers la page où se trouvent les différents produits lié au potage ( graine, bac, ...)
-Critères d'acceptation
+
+'''Critères d'acceptation'''
 
 En tant que client, j'aimerai après m'être inscrit avoir un dashboard qui me permettra d'avoir une vue et un accès sur les différents services et fonctionnalité que m'offre l'application.
 
