@@ -58,21 +58,38 @@ lorsque j'appuie sur le bouton Dashboard, j'ai les boutons:
 
 </details>
 
-<h4>
-    <code>US 2 - 107</code> Live camera
-</h4>
+------
+
+<h2>
+    US 2 - 107 Live camera
+</h2>
 
 En tant que utilisateur, j'aimerai avoir un visuel en direct sur le potager.
 
 <details>
-Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents.
+
+> Utilisateur: client*
+<h3> Description </h3>
+
+* Lorsque l'utilisateur cliquera sur le bouton "potager" de son Dashboard il verra afficher dans une section de la page des images vidéo. Ces images seront le transfert direct des images de la caméra (placée dans le potager).Les images ne seront pas enregistrées, il ne sera donc pas possible de revoir des évènements précédents. 
+
+* Les images apparaîtront grâce à un système de caméra connectée. Cette caméra possède une adresse IP. Grâce à une communication entre la caméra et le vps via les adresses IP nous récupérerons les images en direct sur le vps.
+
+<h3> Critères d'acceptation </h3>
+
+En tant qu'utilisateur je m'attends à voir en direct des images de mon potager sur l'application à tout moment de la journée.
+
+<h3> Cas d'échec </h3>
+
+* Du coté client si la caméra n'est pas connecté ou/et problème de connectivité un message d'erreur apparaître à la place des images.
+
 </details>
 
-> Critères d'acceptation
->> En tant qu'utilisateur je m'attends à voir en direct des images de mon potager sur l'application à tout moment de la journée.
-<h4>
-    <code>US 3 - 102</code> Sign-in
-</h4>
+-----
+
+<h2>
+     US 3 - 102: Sign-in 
+</h2>
 
 En tant que utilisateur, j'aimerai avoir une page d'inscription pour pouvoir m'inscrire sur l'application.
 
@@ -96,9 +113,10 @@ le formulaire contiendra une dernière condition pour le faire valider, tout les
 > Critère d'acceptation
 >> En tant que utilisateur, j'aimerai avoir un formulaire me permettant de m'inscrire sur l'application en toute sécurité, avec des critères de vérification tel que une adresse e-mail déjà utilisé.
 
-<h4>
-    <code>US 4 - 101</code> Login
-</h4>
+-------
+<h2>
+    US 4 - 101: Login
+</h2>
 
 En tant que utilisateur, j'aimerai avoir une page de login pour me connecter à mon compte.
 
@@ -107,9 +125,11 @@ Une page login contenant un input pseudo et mot de passe permettra à l'utilisat
 l'utilisateur chargera une nouvelle page qui sera le Dashboard, en cas de mauvaise vérification un message d'erreur s'affichera "mot de passe ou pseudo incorrect"
 </details>
 
-<h4>
-    <code>US - 105</code> Support personnel
-</h4>
+-------
+
+<h2>
+    US - 105 Support personnel
+</h2>
 
 En tant que utilisateur, j'aimerai avoir accès a un support personnel pour régler les éventuels problèmes (en cas de problèmes).
 
@@ -117,9 +137,11 @@ En tant que utilisateur, j'aimerai avoir accès a un support personnel pour rég
     tmp
 </details>
 
-<h4>
-    <code>US - 106</code> Service statistiques
-</h4>
+------
+
+<h2>
+    US - 106: Service statistiques
+</h2>
 
 En tant que utilisateur, j'aimerai avoir un affichage des données de mon potager (ex : température extérieure , température du sols, humidité , dernière heure d'arrosage).
 
