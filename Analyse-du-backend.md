@@ -1,3 +1,7 @@
+# Analyse du backend
+
+<details>
+
 # Besoins techniques
 
 Il est nécessaire que les utilisateurs de l’application soient capables d’interagir avec un serveur pour se connecter au hardware du potagenial (caméra, sonde, thermomètre, etc) mais aussi pour pouvoir contacter le support technique ou simplement pour enregistrer et se connecter à leur compte utilisateur.
@@ -104,7 +108,23 @@ Nous sommes conscient que pour un petit nombre de données peu structurées il s
 
 # Elements à configurer
 
+</details>
+
+# Documentation du backend
+
+<details>
+
+</details>
+
+# Sécurisation du backend
+
+<details>
+
+</details>
+
 # Sources
+
+<details>
 
 1. Rapid API [En ligne] ; s.d. [consulté le 21 septembre 2021]. Disponible : [rapidapi.com](https://rapidapi.com/collection/backend-api)
 2. buildfire [En ligne] ; s.d. [consulté le 21 septembre 2021]. Disponible : [buildfire.com](https://buildfire.com/create-restful-api-mobile-app/)
@@ -114,3 +134,5 @@ Nous sommes conscient que pour un petit nombre de données peu structurées il s
 6. Section [En ligne] ; 20 août 2020 [consulté le 21 septembre 2021]. Disponible : [section.io](https://www.section.io/engineering-education/node-vs-python/)
 7. Retz J. Rapid API [En ligne] ; 23 avril 2021 [consulté le 21 septembre 2021]. Disponible : [rapidapi.com](https://rapidapi.com/blog/how-to-create-a-mobile-app-with-nodejs/)
 8. Solanki P. Mind Inventory [En ligne] ; 6 mars 2021 [consulté le 21 septembre 2021]. Disponible : [mindinventory.com](https://www.mindinventory.com/blog/python-vs-node-js/)
+
+</details>
