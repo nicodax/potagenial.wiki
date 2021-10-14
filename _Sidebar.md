@@ -39,8 +39,8 @@
 # 6. Technologie
 
 * [[Analyse du frontend]]
-* [[Frontend]]
-* ...
+* [[Analyse du backend]]
+* [[Analyse de la DB]]
 
 # 7. Architecture / Schémas
 
