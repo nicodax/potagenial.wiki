@@ -40,7 +40,9 @@
 
 * [[Analyse du frontend]]
 * [[Analyse du backend]]
+* [[Analyse des services d'hébergement]]
 * [[Analyse de la DB]]
+
 
 # 7. Architecture / Schémas
 
