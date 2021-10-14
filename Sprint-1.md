@@ -31,6 +31,16 @@ Quelques modifications doivent être apporté compte tenu des remarques lors Spr
 * Ordonner les US dans le wiki car cela n'avait pas été fait.
 * Faire une liste pour le hardware et essayer de l'avoir le plus vite possible.
 
+
+## 2. Daily Scrum Meeting
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?
+
+Lorsque nous communiquions c'était en général via Discord. La communication se faisait soit oralement soit par écrit (surtout pour les petites questions). Nous n'avions pas souvent de réunion par manque de réponse.
+
+### Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ?
+
+Nous n'avons pas eu l'occasion d'organiser des Daily Scrum.
+
 ## 3. Sprint Review  
 
 ### Comment s'est passé la démo ? 
@@ -54,32 +64,41 @@ La démo n’a pas été montrée au client.
 
 ### Comment le sprint s'est-il déroulé ?
 
-C’était assez lent à cause du manque de communication.
+C’était assez lent à cause du manque de communication. Il n'y a pas eu beaucoup d'avancement. 
 
 ### Qu'est-ce qui s'est bien passé
-Les tâches techniques et les taches divers on bien avancées. 
-L’accord sur le projet. Les idées se rejoignes bien. La planification et la description on été assez vite. Très vite tout le monde savez ce qu’il fallait apporter au projet (TD, TT, US)
-Trello est très clair et toutes les informations s’y trouvent
+
+* Les tâches techniques et les taches divers on bien avancées. 
+* L’accord sur le projet, les idées se rejoignent bien. La planification et la description on été assez vite. Très vite tout le monde savez ce qu’il fallait apporter au projet (TD, TT, US)
+* Trello est très clair et toutes les informations s’y trouvent
 
 ### Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
 
-La participation de tout le monde aux réunions et aux Sprint
-La communication 
-Pas assez d’informations sur le git, du coup on ne sait vraiment pas qui a fait quoi et comment les autres avances. Faire vivre le git comme ça tout le monde sait ce qui a été fait malgré les absences. 
-Mettre des deadlines et organiser des réunions plus souvent. Efficacité des réunions.
-Faire des petites réunions en groupe de travail et une grosse réunion les mercredis avant le cours. Des réunions de 10 min pour dire que tout va bien. 
-Garder le wiki à jour et terminer de le remplir.
-S’inscrire aux cartes sur Trello
+* La participation de tout le monde aux réunions et aux Sprint
+* La communication 
+* Pas assez d’informations sur le git, du coup on ne sait pas vraiment qui a fait quoi et comment les autres avancent. 
+* Faire vivre le git comme ça tout le monde sait ce qui a été fait malgré les absences. 
+* Mettre des deadlines et organiser des réunions plus souvent. Efficacité des réunions.
+* Faire des petites réunions en groupe de travail et une grosse réunion les mercredis avant le cours. 
+* Des réunions de 10 min pour dire que tout va bien. 
+* Garder le wiki à jour et terminer de le remplir.
+* S’inscrire aux cartes sur Trello
 
 ### Que pensez-vous…
-***** des résultats obtenus ?
-Même avis pour la démo, un peu déçu de ne pas avoir avancé plus. 
+#### des résultats obtenus ?
 
-### de l'efficacité de l'équipe ? Des relations dans l'équipe ?
+La démonstration nous a éclairée sur le fait que les résultats obtenus n'était pas suffisant par rapport à nos ambitions. 
+
+#### de l'efficacité de l'équipe ? Des relations dans l'équipe ?
+
 Voir plus haut
 
-### de vos méthodes de tavail ? Des outils que vous utilisez ?
-Très brouillon, bcp d’idées mais pas de pratiques, désorienté un peu. Les outils ne sont pas assez bien exploités. 
+#### de vos méthodes de tavail ? Des outils que vous utilisez ?
 
-### de ce que vous pouriez faire pour améliorer votre productivité ?
-Travailler plus.
+Notre méthode de travail est encore un peu brouillon, les idées sont là mais on manque de pratique. C'est surement à cause de la désorientation et du manque de communication au sein du groupe. De plus les outils comme GitHub ne sont pas assez bien exploités. 
+
+#### de ce que vous pouriez faire pour améliorer votre productivité ?
+
+* Travailler plus
+* Travaillez plus en groupe
+* Communiquer
