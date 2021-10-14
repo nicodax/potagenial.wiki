@@ -133,7 +133,24 @@ facile à coder et peu coûteuse.
 
 </details>
 
-  ### Sources
+# Documentation du frontend
+
+<details>
+
+</details>
+
+# Sécurisation du frontend
+
+<details>
+
+</details>
+
+# Sources
+
+<details>
+
 1. [Astuces pour créer une application mobile](https://www.codeur.com/blog/push-notification-ameliorer-conversions/)
 2. [Application hybride](https://www.codeur.com/blog/application-mobile-hybride-ou-native/#:~:text=Une%20application%20native%20est%20sp%C3%A9cifique,av%C3%A8re%20plus%20rapide%20et%20fluide.)
 3. [Application mobile](https://www.lafabriquedunet.fr/applications-mobiles/articles/application-mobile-hybride-vs-native/)
+
+</details>
