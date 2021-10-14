@@ -1,3 +1,7 @@
+# Analyse du frontend
+
+<details>
+
 # Besoins techniques
 Nous avons trouvé plus judicieux de créer une application mobile qui facilitera la tâche à l'utilisateur en ce sens qu'il pourra avoir accès aux informations qu'il souhaite avoir à tout moment et plus facilement.
 Il aura grâce à cette application accès: 
@@ -126,6 +130,8 @@ ne tiennent pas compte de la spécificité de chaque plateforme.
 L’expérience utilisateur s’avère donc basique avec le risque d’avoir un 
 serveur constamment surchargé. Mais l’avantage est qu’elle reste 
 facile à coder et peu coûteuse.
+
+</details>
 
   ### Sources
 1. [Astuces pour créer une application mobile](https://www.codeur.com/blog/push-notification-ameliorer-conversions/)
