@@ -102,3 +102,4 @@ Notre méthode de travail est encore un peu brouillon, les idées sont là mais 
 * Travailler plus
 * Travaillez plus en groupe
 * Communiquer
+* Faire plus de réunion
