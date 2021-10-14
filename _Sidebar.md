@@ -42,6 +42,7 @@
 * [[Analyse du backend]]
 * [[Analyse des services d'hébergement]]
 * [[Analyse de la DB]]
+* [[Analyse du matériel hardware]]
 
 
 # 7. Architecture / Schémas
