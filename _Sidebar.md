@@ -38,7 +38,7 @@
 * [[Sprint 5]]
 # 6. Technologie
 
-* [[Backend]]
+* [[Analyse du frontend]]
 * [[Frontend]]
 * ...
 
