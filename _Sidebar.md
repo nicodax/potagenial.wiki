@@ -31,11 +31,11 @@
 
 # 5. Sprints
 
-* [[Sprint Planning Meeting]]
-* [[Daily Scrum Meeting]]
-* [[Sprint Review]]
-* [[Sprint Retrospective]]
-
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
+* [[Sprint 5]]
 # 6. Technologie
 
 * [[Backend]]
