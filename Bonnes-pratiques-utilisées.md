@@ -1,1 +1,3 @@
-tmp
+Le groupe fait deux réunions par semaine afin de se mettre d'accord sur les différentes choses à faire. L'une est longue afin de se mettre d'accord sur les tâches prioritaires, d'évaluer la ou les personnes en charge de cette même tache et d'évaluer le temps qu'elle prendra.  La seconde est plus courte et a lieu après afin de vérifier l'avancement du boulot, de parler des différents problèmes et de trouver des solutions en cas de problèmes.
+
+Pour ces réunions, nous utilisons trello comme support visuels. Nous suivons les méthodes apprises en cours pour la séparation de tickets.
