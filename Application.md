@@ -1,1 +1,1 @@
-lol
+L'application est en cours de dévelloppement. Elle sera donc disponible d'ici quelques temps. En attendant je vous incite à aller regarder dans la partie code du projet potagéniale afin d'y voir l'avancée.
