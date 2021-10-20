@@ -1,1 +1,1 @@
-.
+La vidéo n'a pas encore été créée car pour la réaliser, il faut que l'application soit fonctionnelle. Elle devrait être disponible peut après la finalisation de cette dernière.
