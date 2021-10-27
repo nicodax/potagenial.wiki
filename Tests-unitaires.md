@@ -4,4 +4,4 @@ Sous Android Studio les tests sont réalisé avec la dépendance JUnit. Les test
 
 # API 
 
-Les API sont également testé dans [https://www.postman.com/speeding-shuttle-599578/workspace/potagenial/example/14451495-0cf2b4ff-ca6d-4f0f-a398-b9b72bf8d1e3]
+Les API sont également testé dans [postman](https://www.postman.com/speeding-shuttle-599578/workspace/potagenial/example/14451495-0cf2b4ff-ca6d-4f0f-a398-b9b72bf8d1e3)
