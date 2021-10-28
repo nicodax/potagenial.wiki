@@ -23,3 +23,5 @@ Les fichiers package*.json correspondent aux informations propres au projet Node
 Le dossier "src" contient les différentes routes de l'API, ainsi que leurs controllers. De plus, le script de connection à la BDD s'y trouve également.
 
 Pour finir, le fichier tables.md correspond à l'ensembles des commandes SQL DDL & DML.
+
+Un fichier ".env" est situé à ce niveau dans les dossiers du VPS. Celui-ci contient les variables sensibles (que nous ne désirons pas divulguer sur GitHub)
