@@ -5,7 +5,7 @@
 <h1 align="center">Projet Integration : Potagénial.</h1>
 
 <p align="center">
-  Groupe 3 : DAXHELET Nicolas, DELANNOIT Grégoire, WAETERMANS Arnaud, MONTALTO Logan, BASNET Devashish, AWOUNTSA Aurelle et KHAZOUM Noelle.
+  Groupe 3 : DAXHELET Nicolas, DELANNOIT Grégoire, MONTALTO Logan, AWOUNTSA Aurelle et KHAZOUM Noelle.
 </p>
 <p align="center">
   Professeur : Julien CASTIAUX, Laurent SCHALKWIJK, Louis VAN DORMAEL, Marie-Noël VROMAN.
