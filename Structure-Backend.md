@@ -20,6 +20,6 @@ Le fichier index.js correspond au point d'entrée du serveur Express.js.
 
 Les fichiers package*.json correspondent aux informations propres au projet Node.js.
 
-Le dossier "sec" contient les différentes routes de l'API, ainsi que leurs controllers. De plus, le script de connection à la BDD s'y trouve également.
+Le dossier "src" contient les différentes routes de l'API, ainsi que leurs controllers. De plus, le script de connection à la BDD s'y trouve également.
 
 Pour finir, le fichier tables.md correspond à l'ensembles des commandes SQL DDL & DML.
