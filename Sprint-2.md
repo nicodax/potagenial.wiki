@@ -26,7 +26,7 @@ signant login ok
 
 wiki facile
 
-aurélie : bcp de sources sur internet, jamais dans le flou
+aurélle : bcp de sources sur internet, jamais dans le flou
 
 ### mal passé
 
