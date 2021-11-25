@@ -19,4 +19,8 @@ Monsieur Van Dormael a apporté des remarques:
 ## Sprint retrospective
 
 pas d'avancement niveau communication, chacun de son côté, heureusement tout le monde a travaillé sur sa tache assignée, notamment Noelle et Aurelle et Nicolas qui a eu quelques difficultés. Pas de signe de la part de Logan et Grégoire. Ils étaient aussi absent lors du sprint meeting
+
+## Avis personnel
+
+Noelle: Ce Sprint a été le plus compliqué et le moins productif. Il faudra tout rattraper lors du prochain Sprint. 
  
