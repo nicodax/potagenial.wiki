@@ -1,1 +1,2 @@
-tmp
+Notre client pour ce projet est monsieur Daniel Lejeune qui est un homme retraité qui s'est lancé dans un potager et une petite ferme. Il possède plusieurs potagers de plusieurs variétés de fruits et legumes et les à reparti en fonction de leur classe.
+Il aimerai que lorsqu'il va en voyage ou est en incapacité de d'arroser ses plantes, que cela puisse se faire tout seul. De plus, suite au multiple échec de ses précédentes cultures, monsieur Daniel aimerait pouvoir connaitre le taux d'humidité de la terre pour chaque potager afin de savoir si cet humidité est propice pour la plante.
