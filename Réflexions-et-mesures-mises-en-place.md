@@ -39,6 +39,8 @@ Il faut évaluer les danger et les conséquences sur la protection des données 
 </details>
 
 
+### Source
+[GDPR en détails](https://www.retis.be/gdpr-explication/)
 
 
 
