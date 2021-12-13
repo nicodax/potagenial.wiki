@@ -43,4 +43,12 @@ Il faut évaluer les danger et les conséquences sur la protection des données 
 [GDPR en détails](https://www.retis.be/gdpr-explication/)
 
 
+# Application RGPD à Potagenial
 
+> site RGPD - politique de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
+
+> police de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
+
+> termes et conditions: https://www.privacypolicies.com/live/64674c1b-519d-443f-9967-574825f9b3eb
+
+> Mentions légales: https://www.generer-mentions-legales.com/download.php?ref=fabk3d2vvlyvoji573crocdr4wgwmd&e=o
