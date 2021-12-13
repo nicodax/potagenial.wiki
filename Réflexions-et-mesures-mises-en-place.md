@@ -64,3 +64,5 @@ Elle explique comment les données sont collectées et traitées, comment elles 
 * Mentions légales 
 
 > vous trouverez nos mentions légales [ici](https://www.generer-mentions-legales.com/download.php?ref=fabk3d2vvlyvoji573crocdr4wgwmd&e=o)
+
+* Conditions générales d'utilisation
