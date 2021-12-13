@@ -51,15 +51,16 @@ Afin de répondre au règlement, les documents suivant sont accessible via notre
 
 * La politique de confidentialité
 
-> vous trouverez notre police de confidentialité [ici](https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb)
+> vous trouverez notre police de confidentialité [ici](https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb) ou [ici](https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb)
 
 "Une politique de confidentialité est un document ou un contrat qui expose les engagements de l’entreprise en matière de traitement des données personnelles des utilisateurs". [source](https://www.captaincontrat.com/gestion/politique-de-confidentialite-rgpd/quest-ce-quune-charte-politique-de-confidentialite-me-julien-smadja)
 Elle explique comment les données sont collectées et traitées, comment elles sont supprimées et pour finir les finalités des différents procédés.
 
-> site RGPD - politique de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
+* Termes et conditions
 
-> police de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
+> vous trouverez nos termes et conditions [ici](https://www.privacypolicies.com/live/64674c1b-519d-443f-9967-574825f9b3eb)
 
-> termes et conditions: https://www.privacypolicies.com/live/64674c1b-519d-443f-9967-574825f9b3eb
 
-> Mentions légales: https://www.generer-mentions-legales.com/download.php?ref=fabk3d2vvlyvoji573crocdr4wgwmd&e=o
+* Mentions légales 
+
+> vous trouverez nos mentions légales [ici](https://www.generer-mentions-legales.com/download.php?ref=fabk3d2vvlyvoji573crocdr4wgwmd&e=o)
