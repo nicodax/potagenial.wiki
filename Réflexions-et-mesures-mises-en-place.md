@@ -45,6 +45,17 @@ Il faut évaluer les danger et les conséquences sur la protection des données 
 
 # Application RGPD à Potagenial
 
+Dans le cadre de notre projet nous avons générer tous les documents juridiques permettant de respecter le RGPD. Des sites proposent de générer gratuitement ces différents documents. Il se peut donc que toutes les mentions et les conditions ne soient pas tout à fait adaptées à notre application. Cependant les grandes lignes s'y trouvent à savoir, les droits des utilisateurs, le droit à l'oubli, la sécurité et le droit à la portabilité des données. En ce qui concerne la sécurité, nous pouvons garantir la sécurité des données de nos utilisateurs plus en détails dans la section [Sécurité](https://github.com/nicodax/potagenial/wiki/Sécurité).
+
+Afin de répondre au règlement, les documents suivant sont accessible via notre application;
+
+* La politique de confidentialité
+
+> vous trouverez notre police de confidentialité [ici](https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb)
+
+"Une politique de confidentialité est un document ou un contrat qui expose les engagements de l’entreprise en matière de traitement des données personnelles des utilisateurs". [source](https://www.captaincontrat.com/gestion/politique-de-confidentialite-rgpd/quest-ce-quune-charte-politique-de-confidentialite-me-julien-smadja)
+Elle explique comment les données sont collectées et traitées, comment elles sont supprimées et pour finir les finalités des différents procédés.
+
 > site RGPD - politique de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
 
 > police de confidentialité: https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb
