@@ -54,15 +54,24 @@ Afin de répondre au règlement, les documents suivant sont accessible via notre
 > vous trouverez notre police de confidentialité [ici](https://www.privacypolicies.com/live/035980b0-0c72-490c-b4b8-88f78f1cbcfb) ou [ici](https://editioneo.com/workflows/review/id/43073)
 
 "Une politique de confidentialité est un document ou un contrat qui expose les engagements de l’entreprise en matière de traitement des données personnelles des utilisateurs". [source](https://www.captaincontrat.com/gestion/politique-de-confidentialite-rgpd/quest-ce-quune-charte-politique-de-confidentialite-me-julien-smadja)
-Elle explique comment les données sont collectées et traitées, comment elles sont supprimées et pour finir les finalités des différents procédés.
+Elle explique comment les données sont collectées et traitées, comment elles sont supprimées et pour finir les finalités des différents procédés. Elle doit être lue et acceptée par le client au moment de l'inscription pour notre application. 
 
 * Termes et conditions
 
 > vous trouverez nos termes et conditions [ici](https://www.privacypolicies.com/live/64674c1b-519d-443f-9967-574825f9b3eb)
 
+Les termes et conditions sont des modalités temporelles d'un contrat. Le terme est un accomplissement futur certain et la condition incertaine. Il faut prévenir le client des termes et conditions au moment de conclure le contrat. Dans notre application c'est au moment de l'inscription que le client pourra retrouver nos termes et conditions.
+[source](https://www.etudier.com/dissertations/Droit-Des-Obligations-Le-Terme-Et/507489.html).
 
 * Mentions légales 
 
 > vous trouverez nos mentions légales [ici](https://www.generer-mentions-legales.com/download.php?ref=fabk3d2vvlyvoji573crocdr4wgwmd&e=o)
 
+"Les mentions légales désignent les mentions obligatoires qui doivent apparaître sur tout support de communication. Les mentions légales d'un site internet ou d'une application servent à assurer une certaine transparence, à rassurer les internautes sur l'identité de celui qui émet les informations. La personne morale ou physique devient l'éditeur du site et est responsable de son contenu." [source](https://www.journaldunet.fr/business/dictionnaire-du-marketing/1198321-mentions-legales-definition-traduction/)
+L'utilisateur pourra retrouver nos mentions légales une fois connecté sur l'application dans la partie "Service".
+
+
 * Conditions générales d'utilisation
+
+"Comme leur nom l’indique, les conditions générales d’utilisation définissent et encadrent les modalités d’accès et de navigation sur le site Internet, et déterminent les droits et les obligations respectifs de l’utilisateur et de l’éditeur dans le cadre de l’utilisation du site. Les CGU ne sont pas obligatoires." [source](https://www.captaincontrat.com/contrats-commerciaux-cgv/cgv-cgu-cga/cgu-conditions-generales-utilisation).
+L'utilisateur pourra retrouver nos conditions générales d'utilisations une fois connecté sur l'application dans la partie "Service".
