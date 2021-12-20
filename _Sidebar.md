@@ -23,7 +23,6 @@
 
 * [[Description des types d'utilisateurs]]
 * [[User stories]]
-* [[Description User stories]]
 
 # 4. Intégration
 
@@ -41,7 +40,6 @@
 * [[Analyse du frontend]]
 * [[Analyse du backend]]
 * [[Analyse des services d'hébergement]]
-* [[Analyse de la DB]]
 * [[Analyse du matériel hardware]]
 
 
