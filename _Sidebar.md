@@ -11,6 +11,7 @@
 * [[Objectif du projet]]
 * [[Maquettes et schémas]]
 * [[Contraintes techniques]]
+* [[Demandes fonctionnelles]]
 
 # 2. Client
 
@@ -81,43 +82,3 @@
 
 
 
-# Outils d'organisation
-
-* [Trello](https://trello.com/b/6JhS7omY/potagenial)
-* [[Rôles]]
-* [[Pratiques GitHub & Trello]]
-
-# Cahier des Charges
-
-* [[Demandes fonctionnelles]]
-* [[Enveloppe budgétaire]]
-
-# Frontend
-
-* [[Analyse du frontend]]
-* [[Documentation du frontend]]
-* [[Sécurisation du frontend]]
-
-# Backend
-
-* [[Analyse du backend]]
-* [[Documentation du backend]]
-* [[Sécurisation du backend]]
-
-# Hardware
-
-* [[Analyse du matériel hardware]]
-* [[Documentation du matériel hardware]]
-* [[Sécurisation du matériel hardware]]
-
-# Hébergement
-
-* [[Analyse des services d'hébergement]]
-* [[Documentation des services d'hébergement]]
-* [[Sécurisation des services d'hébergement]]
-
-# Service VoIP
-
-* [[Analyse du service VoIP]]
-* [[Documentation du service VoIP]]
-* [[Sécurisation du service VoIP]]
