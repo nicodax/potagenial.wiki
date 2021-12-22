@@ -4,7 +4,7 @@ Notre API établit le lien entre :
 
 Structure de l'API :
 
-> * [[Routes /authorization/]]
-> * [[Routes /help/]]
-> * [[Routes /settings/]]
-> * [[Routes /user/]]
+> * [Routes /authorization/](https://github.com/nicodax/potagenial/wiki/Routes--authorization)
+> * [Routes /help/](https://github.com/nicodax/potagenial/wiki/Routes--help)
+> * [Routes /settings/](https://github.com/nicodax/potagenial/wiki/Routes--settings)
+> * [Routes /user/](https://github.com/nicodax/potagenial/wiki/Routes--user)
