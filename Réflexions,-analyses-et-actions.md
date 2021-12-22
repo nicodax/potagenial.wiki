@@ -34,17 +34,26 @@ grace à ce projet, les utilisateurs auront l'opportunité de réduire la faim c
 
 
 ## Démarche RSE
+La RSE se définie comme l'intégration volontaire des préoccupations sociales et écologiques des entreprises à leurs activités commerciales et leurs relations avec leurs parties prenantes<br>
+Concrètement, les démarches et stratégies RSE renvoient aux différentes politiques mises en place dans les entreprises pour contribuer par exemple à la protection de l’environnement, la réduction des émissions de gaz à effet de serre, mais aussi à la amélioration de la qualité des produits, l’inclusion sociale, ou le développement économique.<br>Notre projet est inscrit dans une démarche RSE et ce pour plusieurs raisons<br>
+* Il respecte au minimum 2 ODD
+* Il permet de réduire la production des gaz à effet de serre car facilite la culture de plusieurs variétés de produit frais ce qui réduit la pollution causée par les déplacement des véhicules lors du transport de certaines cultures faite ailleurs. <br>
+* Il constitue un aspect économique du simple fait de permettre à l'utilisateur de faire des économies financières<br>
+* La protection de l'environnement est garantie sur le long terme.<br>
+* Il respecte les principes du développement durable.<br>
 
-> Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
-> soit au niveau de sa conception (eco-socio-conception & cycle de vie Cradle2Cradle)
-> soit au niveau de sa fonctionnalité
+La démarche Cradle to Cradle définit et favorise le développement de produits upcyclables; contrairement au recyclage conventionnel, elle maintient la qualité des matières premières tout au long des multiples cycles de vie du produit et de ses composants. C’est une philosophie d’éco-conception et d’économie circulaire qui suggère que l’espèce humaine et ses activités ne sont pas un problème pour la nature ou la santé, et qu’il est possible de « faire du bien » en visant un impact positif plutôt que de seulement « faire moins mal » en réduisant ses impacts; ce projet à pour but non seulement d'améliorer la vie de l'utilisateur mais aussi de la changé. Ce changement sera visible dans l'aisance de s'adonner à ses activités quotidienne tout en prenant soin de son potager. De pouvoir voyager sans gêne et sans crainte.
+<br>
+Pour ce qui est de la fonctionnalité et du fonctionnement de ce projet pour l'utilisateur, nous nous sommes donnés pour mission de concevoir un outil simple d'usage et utile pour un bon nombre de classes sociale.<br>
+Sa conception bien que complexe n'influe pas sur son utilisation ; il permet de combler plusieurs besoins sociétal dans la mesure où le produit réaliser permettra à plusieurs personnes de pouvoir enfin se lancer dans l'agriculture lier à l'auto-consommassion, permettra de mieux comprendre les besoins d'une plante et de la terre qui la porte. Il permettra de facilité la vie de l'utilisateur.<br><br>
+## Green-IT<br><br>
 
-## Green-IT
+La Green-IT ou numérique responsable est l'ensemble des technologies de l’information et de la communication dont l’empreinte économique, écologique, sociale et sociétale a été volontairement réduite et / ou qui aident l’humanité à atteindre les objectifs du développement durable
 
-> Intégrer la logique du Green-IT dans votre projet
+En évitant toute répétition de ce qui est mentionné plus haut, notre projet intègre parfaitement la logique de la Green-IT car il présente des aspects économique, écologique, Informatique.
 
 ## Accessibilité numérique
-> Intégrer la logique de l'accessibilité numérique dans votre projet
+Le rendu de ce projet est accessible numériquement car le support du rendu se trouve sur le GSM de l'utilisateur
 
 ## Respect du cerveau
 
