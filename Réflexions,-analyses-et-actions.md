@@ -53,8 +53,12 @@ La Green-IT ou numérique responsable est l'ensemble des technologies de l’inf
 En évitant toute répétition de ce qui est mentionné plus haut, notre projet intègre parfaitement la logique de la Green-IT car il présente des aspects économique, écologique, Informatique.
 
 ## Accessibilité numérique
-Le rendu de ce projet est accessible numériquement car le support du rendu se trouve sur le GSM de l'utilisateur
+Le rendu de ce projet est accessible numériquement car le support du rendu est le GSM de l'utilisateur
 
 ## Respect du cerveau
 
 > Exploitez le dossier sur le respect du cerveau de votre consommateur si vous avez un site internet ou une application. (cfr dossier sur Moodle)
+Dans ce projet, nous avons scrupuleusement respecter les bonnes pratique pour respecter le cerveau de nos consommateur. <br>
+Du simple fait que notre application n'envoie pas de notifications ou de rappel constant permet de ne pas captivé trop longtemps et constamment notre lobe pariétal.<br>
+De plus, de ce qui est des données importants pour  l'utilisateur, elles sont diffusées en temps réel pas de pression en ce qui concerne l'affichage des données ; n'aura donc pas d'impact sur les amygdales de l'utilisateur. 
+ 
