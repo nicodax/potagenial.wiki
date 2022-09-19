@@ -1,5 +1,4 @@
 <p align="center">
-  <img alt="YAP" src="http://i.imgur.com/dNYswmI.gif">
   <img src="https://imgur.com/a/KSBoM8U">
 </p>
 
